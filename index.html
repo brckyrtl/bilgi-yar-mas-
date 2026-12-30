@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilgi Yarışması</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Bilgi Yarışması</h1>
+
+    <section id="baslangic">
+      <p>10 soru, her soru için 20 saniye. Sorular İngilizcedir.</p>
+      <form id="form">
+        <input id="isim" type="text" placeholder="Adın" aria-label="Adın" maxlength="20" required>
+        <button id="basla" type="submit">Başla</button>
+      </form>
+      <p id="mesaj" role="status"></p>
+    </section>
+
+    <section id="oyun" hidden>
+      <div class="bilgi">
+        <span id="sira"></span>
+        <span id="sure"></span>
+        <span id="puan"></span>
+      </div>
+      <h2 id="soru" lang="en"></h2>
+      <div id="secenekler" lang="en"></div>
+      <button id="sonraki" type="button" hidden>Sonraki</button>
+    </section>
+
+    <section id="bitis" hidden>
+      <h2 id="sonuc"></h2>
+      <button id="tekrar" type="button">Tekrar oyna</button>
+    </section>
+
+    <section>
+      <h2>Skor Tablosu</h2>
+      <ol id="skorlar"></ol>
+    </section>
+
+    <footer>Sorular: <a href="https://opentdb.com/">Open Trivia Database</a> (CC BY-SA 4.0)</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

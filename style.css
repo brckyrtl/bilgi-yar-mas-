@@ -1,0 +1,65 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #eeeaf8;
+  color: #231b3a;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  padding: 32px 16px;
+}
+
+main {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+h1 { font-size: 1.6rem; margin-bottom: 16px; }
+h2 { font-size: 1.2rem; margin: 16px 0 12px; }
+
+section { margin-bottom: 24px; }
+
+form { display: flex; gap: 8px; margin-top: 12px; }
+
+input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #c8c0e0;
+  border-radius: 6px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #5b3fc4;
+  color: #fff;
+}
+
+button:disabled { cursor: default; opacity: 0.7; }
+
+.bilgi { display: flex; justify-content: space-between; font-weight: 600; }
+
+#secenekler { display: grid; gap: 8px; margin-bottom: 12px; }
+
+#secenekler button {
+  text-align: left;
+  background: #f4f2fb;
+  color: #231b3a;
+  border: 1px solid #c8c0e0;
+}
+
+#secenekler button.dogru { background: #c9efd6; border-color: #1b7f43; opacity: 1; }
+#secenekler button.yanlis { background: #f8d3d0; border-color: #b42318; opacity: 1; }
+
+ol { padding-left: 24px; }
+
+footer { font-size: 0.85rem; }
+
+a { color: #5b3fc4; }
